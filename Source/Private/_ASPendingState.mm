@@ -1121,6 +1121,9 @@ static CGColorRef blackColorRef = NULL;
   if (flags.setCornerRadius)
     layer.cornerRadius = cornerRadius;
 
+  if (flags.setMaskedCorners)
+    layer.maskedCorners = maskedCorners;
+
   if (flags.setContentMode)
     view.contentMode = contentMode;
 
